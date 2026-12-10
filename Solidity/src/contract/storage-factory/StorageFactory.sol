@@ -1,8 +1,11 @@
 / SPDX-License-Identifier: MIT
 //https://github.com/Cyfrin/remix-storage-factory-cu/blob/main/StorageFactory.sol
 // 
-// https://youtu.be/umepbfKp5rI?t=14461
+ 
+//https://youtu.be/umepbfKp5rI?t=13292
 
+
+//https://youtu.be/umepbfKp5rI?t=14442
 pragma solidity ^0.8.19;
 
 //  push buttons order 
@@ -26,7 +29,8 @@ contract StorageFactory {
     }
 
  function sfStore(uint256 _index,  uint256 _simpleStorageNumber)  public  { 
-
+        //Addrres
+		//ABI  Application binery intrface
         listOfSimpleStorageContracts[_index].store(  _simpleStorageNumber  );
   }
  
