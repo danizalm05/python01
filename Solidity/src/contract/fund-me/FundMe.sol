@@ -2,7 +2,11 @@
 //https://github.com/Cyfrin/remix-fund-me-cu/blob/main/FundMe.sol
 //https://youtu.be/umepbfKp5rI?t=15149
 //https://coinsbench.com/walkthrough-using-chainlink-data-feeds-for-computation-in-cryptozombies-71ac9bb7abba 
-//https://youtu.be/umepbfKp5rI?t=21093
+
+
+//https://youtu.be/umepbfKp5rI?t=15239
+
+//https://youtu.be/umepbfKp5rI?t=15495
 //Start MetaMask bofore llstarting Remix
 // In remix you sould chose enviroment :'Injected provider - Metamask'
 
